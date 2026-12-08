@@ -6,7 +6,7 @@
   <title>Mitkuwa Furniture | ምትኳ ፈርኒቸር</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Ethiopic:wght@400;600;700&family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Ethiopic:wght@400;600;700&family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
     :root {
       --bg-cream: #faf7f2;
@@ -15,7 +15,7 @@
       --wood-medium: #6f4e37;
       --accent-gold: #c59b6d;
       --text-main: #2b2623;
-      --text-muted: #5a524d;
+      --text-muted: #524a45;
       --border-light: #e6dfd5;
     }
 
@@ -30,14 +30,14 @@
       font-family: 'Plus Jakarta Sans', 'Noto Sans Ethiopic', sans-serif;
       background-color: var(--bg-cream);
       color: var(--text-main);
-      font-size: 19px;
+      font-size: 22px;
       line-height: 1.65;
       overflow-x: hidden;
     }
 
     h1, h2, h3 {
       font-family: 'Playfair Display', 'Noto Sans Ethiopic', serif;
-      line-height: 1.2;
+      line-height: 1.18;
     }
 
     /* Navigation Bar */
@@ -45,11 +45,11 @@
       position: fixed;
       top: 0;
       width: 100%;
-      background: rgba(250, 247, 242, 0.94);
+      background: rgba(250, 247, 242, 0.95);
       backdrop-filter: blur(10px);
       border-bottom: 1px solid var(--border-light);
       z-index: 1000;
-      padding: 1.1rem 6%;
+      padding: 1.1rem 5%;
       display: flex;
       justify-content: space-between;
       align-items: center;
@@ -58,7 +58,7 @@
 
     .logo {
       font-family: 'Playfair Display', 'Noto Sans Ethiopic', serif;
-      font-size: 1.9rem;
+      font-size: clamp(1.7rem, 3vw, 2.3rem);
       font-weight: 700;
       color: var(--wood-dark);
       text-decoration: none;
@@ -79,7 +79,7 @@
       text-decoration: none;
       color: var(--text-main);
       font-weight: 600;
-      font-size: 1.15rem;
+      font-size: 1.35rem;
       transition: color 0.3s;
     }
 
@@ -91,12 +91,12 @@
       background-color: var(--wood-dark);
       color: #fff;
       border: none;
-      padding: 0.65rem 1.35rem;
+      padding: 0.75rem 1.6rem;
       border-radius: 50px;
       cursor: pointer;
       font-family: 'Plus Jakarta Sans', 'Noto Sans Ethiopic', sans-serif;
-      font-weight: 600;
-      font-size: 1.05rem;
+      font-weight: 700;
+      font-size: 1.25rem;
       transition: transform 0.2s, background-color 0.3s;
     }
 
@@ -107,9 +107,8 @@
 
     /* Hero Section - Front & Center */
     .hero {
-      height: 100vh;
-      min-height: 640px;
-      background: linear-gradient(rgba(28, 19, 14, 0.58), rgba(28, 19, 14, 0.68)),
+      min-height: 100vh;
+      background: linear-gradient(rgba(28, 19, 14, 0.58), rgba(28, 19, 14, 0.72)),
                   url('https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1800&q=80') center/cover no-repeat;
       display: flex;
       flex-direction: column;
@@ -117,14 +116,14 @@
       align-items: center;
       text-align: center;
       color: #fff;
-      padding: 0 1.5rem;
+      padding: 7rem 1.5rem 4rem;
     }
 
     .hero-badge {
       text-transform: uppercase;
       letter-spacing: 3px;
-      font-size: 1.15rem;
-      font-weight: 600;
+      font-size: clamp(1.15rem, 2.2vw, 1.5rem);
+      font-weight: 700;
       color: var(--accent-gold);
       margin-bottom: 1.2rem;
       opacity: 0;
@@ -132,20 +131,20 @@
     }
 
     .hero h1 {
-      font-size: clamp(3.4rem, 8vw, 6.4rem);
+      font-size: clamp(3.8rem, 9.5vw, 7.6rem);
       font-weight: 700;
       letter-spacing: 1px;
-      margin-bottom: 1.2rem;
-      text-shadow: 0 4px 20px rgba(0, 0, 0, 0.45);
+      margin-bottom: 1.4rem;
+      text-shadow: 0 6px 24px rgba(0, 0, 0, 0.5);
       opacity: 0;
       animation: fadeUp 1s ease forwards 0.4s;
     }
 
     .hero p {
-      max-width: 740px;
-      font-size: clamp(1.25rem, 2.5vw, 1.6rem);
-      color: #f3ede4;
-      margin-bottom: 2.5rem;
+      max-width: 860px;
+      font-size: clamp(1.4rem, 2.8vw, 1.95rem);
+      color: #f5efe6;
+      margin-bottom: 2.8rem;
       opacity: 0;
       animation: fadeUp 1s ease forwards 0.6s;
     }
@@ -154,10 +153,10 @@
       display: inline-block;
       background-color: var(--accent-gold);
       color: var(--wood-dark);
-      padding: 1.15rem 2.6rem;
-      border-radius: 6px;
+      padding: 1.3rem 3rem;
+      border-radius: 8px;
       text-decoration: none;
-      font-size: 1.2rem;
+      font-size: clamp(1.25rem, 2.2vw, 1.5rem);
       font-weight: 700;
       letter-spacing: 0.5px;
       transition: transform 0.3s, background-color 0.3s;
@@ -181,7 +180,7 @@
       }
     }
 
-    /* Scroll Reveal Class */
+    /* Scroll Reveal Animation */
     .reveal {
       opacity: 0;
       transform: translateY(35px);
@@ -195,36 +194,36 @@
 
     /* Sections General */
     section {
-      padding: 6rem 6%;
+      padding: 6.5rem 5%;
     }
 
     .section-header {
       text-align: center;
-      max-width: 760px;
-      margin: 0 auto 3.8rem;
+      max-width: 860px;
+      margin: 0 auto 4rem;
     }
 
     .section-header h2 {
-      font-size: clamp(2.4rem, 4.5vw, 3.3rem);
+      font-size: clamp(2.8rem, 5.5vw, 4rem);
       color: var(--wood-dark);
-      margin-bottom: 0.9rem;
+      margin-bottom: 1rem;
     }
 
     .section-header p {
-      font-size: 1.25rem;
+      font-size: clamp(1.3rem, 2.2vw, 1.55rem);
       color: var(--text-muted);
     }
 
     /* Collection Grid */
     .grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-      gap: 2.2rem;
+      grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+      gap: 2.4rem;
     }
 
     .card {
       background: var(--bg-white);
-      border-radius: 12px;
+      border-radius: 14px;
       overflow: hidden;
       border: 1px solid var(--border-light);
       box-shadow: 0 8px 24px rgba(44, 30, 22, 0.06);
@@ -233,11 +232,11 @@
 
     .card:hover {
       transform: translateY(-8px);
-      box-shadow: 0 16px 32px rgba(44, 30, 22, 0.14);
+      box-shadow: 0 18px 36px rgba(44, 30, 22, 0.14);
     }
 
     .card-img-wrap {
-      height: 260px;
+      height: 280px;
       overflow: hidden;
     }
 
@@ -253,17 +252,17 @@
     }
 
     .card-body {
-      padding: 1.8rem;
+      padding: 2rem;
     }
 
     .card-body h3 {
-      font-size: 1.7rem;
+      font-size: 2rem;
       color: var(--wood-dark);
-      margin-bottom: 0.7rem;
+      margin-bottom: 0.8rem;
     }
 
     .card-body p {
-      font-size: 1.15rem;
+      font-size: 1.35rem;
       color: var(--text-muted);
     }
 
@@ -272,79 +271,157 @@
       background-color: var(--wood-dark);
       color: #fff;
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
       gap: 3.5rem;
       align-items: center;
     }
 
     .about h2 {
-      font-size: clamp(2.3rem, 4.5vw, 3.1rem);
+      font-size: clamp(2.6rem, 5vw, 3.8rem);
       color: var(--accent-gold);
-      margin-bottom: 1.2rem;
+      margin-bottom: 1.4rem;
     }
 
     .about p {
-      font-size: 1.25rem;
-      color: #e8dfd4;
+      font-size: clamp(1.3rem, 2.2vw, 1.55rem);
+      color: #eee6dc;
       margin-bottom: 1.2rem;
     }
 
     .about img {
       width: 100%;
-      border-radius: 12px;
-      box-shadow: 0 12px 30px rgba(0,0,0,0.35);
+      border-radius: 14px;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
     }
 
     /* Contact Section */
     .contact-container {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-      gap: 3rem;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 3.5rem;
       background: var(--bg-white);
-      padding: 3.2rem;
-      border-radius: 12px;
+      padding: 3.5rem;
+      border-radius: 14px;
       border: 1px solid var(--border-light);
     }
 
     .contact-info h3 {
-      font-size: 2rem;
+      font-size: 2.3rem;
       color: var(--wood-dark);
-      margin-bottom: 1.4rem;
+      margin-bottom: 1.6rem;
     }
 
     .info-item {
-      margin-bottom: 1.5rem;
+      margin-bottom: 1.6rem;
     }
 
     .info-item strong {
       display: block;
       color: var(--wood-medium);
-      font-size: 1.05rem;
+      font-size: 1.2rem;
       text-transform: uppercase;
-      letter-spacing: 0.6px;
-      margin-bottom: 0.2rem;
+      letter-spacing: 0.7px;
+      margin-bottom: 0.25rem;
     }
 
     .info-item span {
-      font-size: 1.2rem;
+      font-size: 1.4rem;
       color: var(--text-main);
+      word-break: break-word;
     }
 
+    /* Social & Direct Contact Links */
+    .social-heading {
+      font-size: 1.6rem;
+      color: var(--wood-dark);
+      margin: 2.2rem 0 1.2rem;
+      font-family: 'Playfair Display', 'Noto Sans Ethiopic', serif;
+    }
+
+    .social-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 1rem;
+    }
+
+    .social-link {
+      display: flex;
+      align-items: center;
+      gap: 0.9rem;
+      padding: 1rem 1.25rem;
+      border-radius: 10px;
+      text-decoration: none;
+      color: var(--wood-dark);
+      background: var(--bg-cream);
+      border: 1px solid var(--border-light);
+      font-weight: 600;
+      font-size: 1.25rem;
+      transition: transform 0.25s ease, background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+    }
+
+    .social-link svg {
+      width: 28px;
+      height: 28px;
+      flex-shrink: 0;
+      fill: currentColor;
+    }
+
+    .social-link:hover {
+      transform: translateY(-3px);
+      color: #fff;
+      border-color: transparent;
+    }
+
+    .social-link.gmail:hover { background-color: #d93025; }
+    .social-link.telegram:hover { background-color: #0088cc; }
+    .social-link.tiktok:hover { background-color: #111111; }
+    .social-link.instagram:hover { background-color: #e1306c; }
+    .social-link.x-twitter:hover { background-color: #000000; }
+
+    .social-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.25;
+      overflow: hidden;
+    }
+
+    .social-name {
+      font-size: 1.2rem;
+      font-weight: 700;
+    }
+
+    .social-handle {
+      font-size: 0.98rem;
+      font-weight: 500;
+      opacity: 0.8;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    /* Contact Form */
     .contact-form {
       display: flex;
       flex-direction: column;
-      gap: 1.2rem;
+      gap: 1.3rem;
+    }
+
+    .contact-form h3 {
+      font-size: 2.3rem;
+      color: var(--wood-dark);
+      margin-bottom: 0.4rem;
     }
 
     .contact-form input,
     .contact-form textarea {
       width: 100%;
-      padding: 1.05rem 1.2rem;
+      padding: 1.2rem 1.35rem;
       border: 1px solid var(--border-light);
-      border-radius: 6px;
+      border-radius: 8px;
       font-family: inherit;
-      font-size: 1.15rem;
+      font-size: 1.3rem;
       background: var(--bg-cream);
+      color: var(--text-main);
     }
 
     .contact-form input:focus,
@@ -357,36 +434,37 @@
       background: var(--wood-dark);
       color: #fff;
       border: none;
-      padding: 1.15rem;
-      border-radius: 6px;
-      font-size: 1.2rem;
-      font-weight: 600;
+      padding: 1.3rem;
+      border-radius: 8px;
+      font-size: 1.4rem;
+      font-weight: 700;
       cursor: pointer;
-      transition: background 0.3s;
+      transition: background 0.3s, transform 0.2s;
     }
 
     .submit-btn:hover {
       background: var(--wood-medium);
+      transform: translateY(-2px);
     }
 
     /* Footer */
     footer {
       background: #1d140e;
-      color: #c7beb5;
+      color: #d6cec6;
       text-align: center;
-      padding: 2.2rem 6%;
-      font-size: 1.1rem;
+      padding: 2.6rem 5%;
+      font-size: 1.25rem;
     }
 
     @media (max-width: 768px) {
-      .logo {
-        font-size: 1.45rem;
-      }
       nav a {
         display: none;
       }
       .contact-container {
-        padding: 1.8rem;
+        padding: 2rem 1.5rem;
+      }
+      .social-grid {
+        grid-template-columns: 1fr;
       }
     }
   </style>
@@ -497,17 +575,17 @@
   <!-- Contact Section -->
   <section id="contact">
     <div class="section-header reveal">
-      <h2 data-en="Visit Our Showroom" data-am="ሾውሩማችንን ይጎብኙ">Visit Our Showroom</h2>
-      <p data-en="Stop by to experience our textures in person or send us a message for custom orders."
-         data-am="ምርቶቻችንን በአካል ለማየት ወይም ልዩ ትዕዛዝ ለመስጠት ያግኙን።">
-        Stop by to experience our textures in person or send us a message for custom orders.
+      <h2 data-en="Visit & Connect With Us" data-am="ሾውሩማችንን ይጎብኙ እና ያግኙን">Visit & Connect With Us</h2>
+      <p data-en="Stop by to experience our textures in person or reach out directly on any platform below."
+         data-am="ምርቶቻችንን በአካል ለማየት ወይም በሚመችዎት ማህበራዊ ሚዲያ እና አድራሻ በቀጥታ ያግኙን።">
+        Stop by to experience our textures in person or reach out directly on any platform below.
       </p>
     </div>
 
     <div class="contact-container reveal">
       <div class="contact-info">
         <h3 data-en="Contact Details" data-am="አድራሻችን">Contact Details</h3>
-        
+
         <div class="info-item">
           <strong data-en="Showroom Address" data-am="የሾውሩም አድራሻ">Showroom Address</strong>
           <span data-en="Bole Sub-City, Main Road, Addis Ababa, Ethiopia"
@@ -522,23 +600,70 @@
         </div>
 
         <div class="info-item">
-          <strong data-en="Email" data-am="ኢሜይል">Email</strong>
-          <span>info@mitkuwafurniture.com</span>
-        </div>
-
-        <div class="info-item">
           <strong data-en="Working Hours" data-am="የስራ ሰዓት">Working Hours</strong>
           <span data-en="Monday – Saturday: 8:30 AM – 7:00 PM"
                 data-am="ከሰኞ – ቅዳሜ፡ ጠዋት 2፡30 – ምሽት 1፡00">
             Monday – Saturday: 8:30 AM – 7:00 PM
           </span>
         </div>
+
+        <!-- Online & Social Contact Links -->
+        <h4 class="social-heading" data-en="Message or Follow Us" data-am="በኦንላይን ያግኙን">Message or Follow Us</h4>
+        <div class="social-grid">
+
+          <!-- Gmail -->
+          <a href="mailto:mitkuwafurniture@gmail.com" class="social-link gmail">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
+            <div class="social-text">
+              <span class="social-name" data-en="Gmail" data-am="ጂሜይል">Gmail</span>
+              <span class="social-handle">mitkuwafurniture@gmail.com</span>
+            </div>
+          </a>
+
+          <!-- Telegram -->
+          <a href="https://t.me/mitkuwafurniture" target="_blank" rel="noopener" class="social-link telegram">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg>
+            <div class="social-text">
+              <span class="social-name" data-en="Telegram" data-am="ቴሌግራም">Telegram</span>
+              <span class="social-handle">@mitkuwafurniture</span>
+            </div>
+          </a>
+
+          <!-- TikTok -->
+          <a href="https://www.tiktok.com/@mitkuwafurniture" target="_blank" rel="noopener" class="social-link tiktok">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.18 8.18 0 0 0 4.78 1.52V6.76a4.85 4.85 0 0 1-1.01-.07z"/></svg>
+            <div class="social-text">
+              <span class="social-name" data-en="TikTok" data-am="ቲክቶክ">TikTok</span>
+              <span class="social-handle">@mitkuwafurniture</span>
+            </div>
+          </a>
+
+          <!-- Instagram -->
+          <a href="https://www.instagram.com/mitkuwafurniture" target="_blank" rel="noopener" class="social-link instagram">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/></svg>
+            <div class="social-text">
+              <span class="social-name" data-en="Instagram" data-am="ኢንስታግራም">Instagram</span>
+              <span class="social-handle">@mitkuwafurniture</span>
+            </div>
+          </a>
+
+          <!-- X (Twitter) -->
+          <a href="https://x.com/mitkuwafurniture" target="_blank" rel="noopener" class="social-link x-twitter">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            <div class="social-text">
+              <span class="social-name" data-en="X (Twitter)" data-am="ኤክስ (X)">X (Twitter)</span>
+              <span class="social-handle">@mitkuwafurniture</span>
+            </div>
+          </a>
+
+        </div>
       </div>
 
       <form class="contact-form" onsubmit="handleFormSubmit(event)">
+        <h3 data-en="Send a Quick Message" data-am="ፈጣን መልዕክት ይላኩ">Send a Quick Message</h3>
         <input type="text" id="nameInput" placeholder="Your Name / ስምዎ" required />
         <input type="tel" id="phoneInput" placeholder="Phone Number / ስልክ ቁጥር" required />
-        <textarea rows="4" id="msgInput" placeholder="Tell us what furniture you are looking for... / የሚፈልጉትን የቤት ዕቃ ይግለጹ..." required></textarea>
+        <textarea rows="5" id="msgInput" placeholder="Tell us what furniture you are looking for... / የሚፈልጉትን የቤት ዕቃ ይግለጹ..." required></textarea>
         <button type="submit" class="submit-btn" data-en="Send Inquiry" data-am="መልዕክት ላክ">Send Inquiry</button>
       </form>
     </div>
@@ -560,17 +685,14 @@
       currentLang = currentLang === 'en' ? 'am' : 'en';
       document.documentElement.lang = currentLang;
 
-      // Update button text
       const toggleBtn = document.getElementById('langToggle');
       toggleBtn.textContent = currentLang === 'en' ? 'አማርኛ' : 'English';
 
-      // Update all elements with data-en and data-am
       document.querySelectorAll('[data-en]').forEach(el => {
         el.innerHTML = el.getAttribute(`data-${currentLang}`);
       });
     }
 
-    // Scroll Reveal Animation
     function revealOnScroll() {
       const reveals = document.querySelectorAll('.reveal');
       reveals.forEach(element => {
@@ -585,11 +707,10 @@
     window.addEventListener('scroll', revealOnScroll);
     window.addEventListener('load', revealOnScroll);
 
-    // Simple Form Alert
     function handleFormSubmit(e) {
       e.preventDefault();
-      alert(currentLang === 'en' 
-        ? 'Thank you for contacting Mitkuwa Furniture! We will call you shortly.' 
+      alert(currentLang === 'en'
+        ? 'Thank you for contacting Mitkuwa Furniture! We will call you shortly.'
         : 'ምትኳ ፈርኒቸርን ስላገኙ እናመሰግናለን! በቅርቡ መልሰን እንደውልልዎታለን።');
       e.target.reset();
     }
